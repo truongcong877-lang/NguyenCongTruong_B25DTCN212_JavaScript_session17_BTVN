@@ -1,0 +1,47 @@
+body{
+    font-family: Arial;
+    background:#eee;
+}
+
+.container{
+    width:420px;
+    margin:50px auto;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.header{
+    background:#d32f2f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+ul{
+    list-style:none;
+    padding:20px;
+}
+
+li{
+    padding:12px;
+    margin-bottom:10px;
+    border-left:5px solid orange;
+    background:#f5e9c9;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+li.done{
+    background:#d9e6d9;
+    border-left:5px solid green;
+    text-decoration:line-through;
+}
+
+.note{
+    text-align:center;
+    font-size:12px;
+    padding:10px;
+    color:gray;
+}
